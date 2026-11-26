@@ -1,0 +1,302 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento de Motores Industriais | Padrão WEG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra Superior Institucional (Azul WEG) -->
+    <header class="weg-header">
+        <div class="container header-wrapper">
+            <div class="brand-area">
+                <div class="weg-badge">
+                    <span class="weg-tag">WEG</span>
+                    <span class="version-tag">v1.0.0</span>
+                </div>
+                <h1>MONITORAMENTO DE MOTORES INDUSTRIAIS</h1>
+                <p>Telemetria em Tempo Real, Análise de Criticidade e Manutenção Preventiva</p>
+            </div>
+            <div class="live-status-card">
+                <div class="pulse-indicator">
+                    <span class="dot"></span>
+                    <span>SISTEMA ATIVO</span>
+                </div>
+                <div class="timestamp">
+                    <small>Última sincronização:</small>
+                    <strong>26/11/2026 • 13:39:00</strong>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- TÓPICO 1: NOSSOS SERVIÇOS PRESTADOS (KPIs) -->
+        <section class="topic-block">
+            <div class="topic-header">
+                <span class="topic-number">01</span>
+                <div>
+                    <h2>Nossos Serviços Prestados</h2>
+                    <p>Indicadores consolidados extraídos da leitura dos ativos em operação</p>
+                </div>
+            </div>
+
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-index">1.</span>
+                        <span class="kpi-title">Total de Motores</span>
+                    </div>
+                    <div class="kpi-number">04</div>
+                    <div class="kpi-footer">Unidades validadas na planta</div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-index">2.</span>
+                        <span class="kpi-title">Temperatura Média</span>
+                    </div>
+                    <div class="kpi-number">72.58 <small>°C</small></div>
+                    <div class="kpi-footer">Limite operacional: 80.0 °C</div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-index">3.</span>
+                        <span class="kpi-title">Corrente Média</span>
+                    </div>
+                    <div class="kpi-number">15.70 <small>A</small></div>
+                    <div class="kpi-footer">Limite operacional: 18.5 A</div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-index">4.</span>
+                        <span class="kpi-title">Potência Total / Média</span>
+                    </div>
+                    <div class="kpi-number">31.5 <small>kW</small></div>
+                    <div class="kpi-footer">Média de 7.88 kW por motor</div>
+                </div>
+
+                <div class="kpi-card kpi-alert">
+                    <div class="kpi-top">
+                        <span class="kpi-index">5.</span>
+                        <span class="kpi-title">Motor Mais Quente</span>
+                    </div>
+                    <div class="kpi-number">MTR-02</div>
+                    <div class="kpi-footer">84.7 °C — Setor de Usinagem</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TÓPICO 2: ASPECTOS AVALIADOS DO MOTOR -->
+        <section class="topic-block">
+            <div class="topic-header">
+                <span class="topic-number">02</span>
+                <div>
+                    <h2>Aspectos Avaliados do Motor</h2>
+                    <p>Parâmetros técnicos monitorados e limites de segurança configurados no sistema</p>
+                </div>
+            </div>
+
+            <div class="aspects-grid">
+                <div class="aspect-card">
+                    <div class="aspect-icon">🏷️</div>
+                    <div class="aspect-info">
+                        <h3>Status & ID / Setor</h3>
+                        <p>Identificação única do ativo, localização fabril e classificação automática.</p>
+                    </div>
+                </div>
+
+                <div class="aspect-card">
+                    <div class="aspect-icon">🌡️</div>
+                    <div class="aspect-info">
+                        <h3>Temperatura</h3>
+                        <p>Monitoramento térmico da carcaça. Limite máx: <strong>80.0 °C</strong></p>
+                    </div>
+                </div>
+
+                <div class="aspect-card">
+                    <div class="aspect-icon">⚡</div>
+                    <div class="aspect-info">
+                        <h3>Corrente</h3>
+                        <p>Consumo elétrico por fase. Limite máx: <strong>18.5 A</strong></p>
+                    </div>
+                </div>
+
+                <div class="aspect-card">
+                    <div class="aspect-icon">📳</div>
+                    <div class="aspect-info">
+                        <h3>Vibração</h3>
+                        <p>Análise mecânica de rolamentos/eixo. Limite máx: <strong>4.5 mm/s</strong></p>
+                    </div>
+                </div>
+
+                <div class="aspect-card">
+                    <div class="aspect-icon">🔄</div>
+                    <div class="aspect-info">
+                        <h3>Rotação</h3>
+                        <p>Velocidade angular do eixo. Faixa segura: <strong>1400 – 1800 RPM</strong></p>
+                    </div>
+                </div>
+
+                <div class="aspect-card">
+                    <div class="aspect-icon">⚙️</div>
+                    <div class="aspect-info">
+                        <h3>Potência & Alertas</h3>
+                        <p>Potência nominal (<strong>kW</strong>) e diagnóstico imediato de anomalias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TÓPICO 3: EXEMPLOS DE MONITORAMENTO (TABELA) -->
+        <section class="topic-block">
+            <div class="topic-header">
+                <span class="topic-number">03</span>
+                <div>
+                    <h2>Painel de Monitoramento dos Ativos</h2>
+                    <p>Leituras detalhadas por equipamento e diagnóstico de ocorrências detectadas</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Status</th>
+                            <th>ID / Setor</th>
+                            <th>Temperatura</th>
+                            <th>Corrente</th>
+                            <th>Vibração</th>
+                            <th>Rotação</th>
+                            <th>Potência</th>
+                            <th>Alertas Detectados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge badge-normal">NORMAL</span></td>
+                            <td>
+                                <strong class="motor-id">MTR-01</strong>
+                                <span class="motor-sector">Estamparia</span>
+                            </td>
+                            <td class="mono">68.4 °C</td>
+                            <td class="mono">14.2 A</td>
+                            <td class="mono">2.1 mm/s</td>
+                            <td class="mono">1750 RPM</td>
+                            <td class="mono">7.5 kW</td>
+                            <td class="no-alert">Nenhuma ocorrência</td>
+                        </tr>
+
+                        <tr class="row-critico">
+                            <td><span class="badge badge-critico">CRÍTICO</span></td>
+                            <td>
+                                <strong class="motor-id">MTR-02</strong>
+                                <span class="motor-sector">Usinagem</span>
+                            </td>
+                            <td class="mono val-critico">84.7 °C</td>
+                            <td class="mono val-critico">19.3 A</td>
+                            <td class="mono val-critico">5.2 mm/s</td>
+                            <td class="mono">1690 RPM</td>
+                            <td class="mono">11.0 kW</td>
+                            <td>
+                                <ul class="alert-list">
+                                    <li>Superaquecimento (84.7 °C)</li>
+                                    <li>Sobrecorrente (19.3 A)</li>
+                                    <li>Vibração elevada (5.2 mm/s)</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr class="row-atencao">
+                            <td><span class="badge badge-atencao">ATENÇÃO</span></td>
+                            <td>
+                                <strong class="motor-id">MTR-03</strong>
+                                <span class="motor-sector">Bobinagem</span>
+                            </td>
+                            <td class="mono">76.2 °C</td>
+                            <td class="mono">17.8 A</td>
+                            <td class="mono val-atencao">4.7 mm/s</td>
+                            <td class="mono">1520 RPM</td>
+                            <td class="mono">5.5 kW</td>
+                            <td>
+                                <ul class="alert-list">
+                                    <li>Vibração elevada (4.7 mm/s)</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><span class="badge badge-normal">NORMAL</span></td>
+                            <td>
+                                <strong class="motor-id">MTR-04</strong>
+                                <span class="motor-sector">Pintura</span>
+                            </td>
+                            <td class="mono">61.0 °C</td>
+                            <td class="mono">11.5 A</td>
+                            <td class="mono">1.8 mm/s</td>
+                            <td class="mono">1780 RPM</td>
+                            <td class="mono">7.5 kW</td>
+                            <td class="no-alert">Nenhuma ocorrência</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TÓPICO 4: PLANO DE MANUTENÇÃO PREVENTIVA -->
+        <section class="topic-block">
+            <div class="topic-header">
+                <span class="topic-number">04</span>
+                <div>
+                    <h2>Plano de Manutenção Preventiva</h2>
+                    <p>Classificação de prioridades para atuação da equipe de engenharia e manutenção</p>
+                </div>
+            </div>
+
+            <div class="maintenance-grid">
+                <div class="maint-card card-critico">
+                    <div class="maint-badge">🛑 PARADA IMEDIATA (CRÍTICO)</div>
+                    <p class="maint-desc">Motores com <strong>2 ou mais parâmetros</strong> fora do limite operacional:</p>
+                    <div class="maint-output">
+                        <code>['MTR-02'] — Usinagem (3 ocorrências)</code>
+                    </div>
+                </div>
+
+                <div class="maint-card card-atencao">
+                    <div class="maint-badge">⚠️ INSPEÇÃO PROGRAMADA (ATENÇÃO)</div>
+                    <p class="maint-desc">Motores com <strong>1 parâmetro</strong> fora do limite operacional:</p>
+                    <div class="maint-output">
+                        <code>['MTR-03'] — Bobinagem (1 ocorrência)</code>
+                    </div>
+                </div>
+
+                <div class="maint-card card-normal">
+                    <div class="maint-badge">✅ OPERAÇÃO ESTÁVEL (NORMAL)</div>
+                    <p class="maint-desc">Motores operando dentro de <strong>todos os limites</strong>:</p>
+                    <div class="maint-output">
+                        <code>['MTR-01', 'MTR-04']</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="weg-footer">
+        <div class="container footer-content">
+            <span><strong>monitor_motores_python</strong> • Sistema de Monitoramento Industrial</span>
+            <span>Identidade Visual Inspirada na Engenharia WEG</span>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,512 @@
+/* style.css */
+:root {
+    /* Paleta Oficial WEG */
+    --weg-blue-primary: #00579D;
+    --weg-blue-dark: #003A6C;
+    --weg-blue-light: #0072CE;
+    --weg-blue-soft: #EBF4FB;
+    --weg-cyan-accent: #00A3E0;
+
+    /* Neutros Industriais */
+    --bg-page: #F2F5F8;
+    --bg-card: #FFFFFF;
+    --text-dark: #111827;
+    --text-muted: #4B5563;
+    --border-light: #D1D9E2;
+
+    /* Semântica de Status */
+    --critico-main: #D92D20;
+    --critico-bg: #FEF3F2;
+    --critico-border: #FECDCA;
+
+    --atencao-main: #D97706;
+    --atencao-bg: #FFFBEB;
+    --atencao-border: #FDE68A;
+
+    --normal-main: #059669;
+    --normal-bg: #ECFDF5;
+    --normal-border: #A7F3D0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-dark);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header WEG */
+.weg-header {
+    background: linear-gradient(135deg, var(--weg-blue-dark) 0%, var(--weg-blue-primary) 65%, var(--weg-blue-light) 100%);
+    color: #FFFFFF;
+    padding: 32px 0;
+    border-bottom: 5px solid var(--weg-cyan-accent);
+    box-shadow: 0 4px 20px rgba(0, 58, 108, 0.2);
+    margin-bottom: 40px;
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.weg-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.weg-tag {
+    background-color: #FFFFFF;
+    color: var(--weg-blue-primary);
+    font-weight: 800;
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+.version-tag {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.brand-area h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+}
+
+.brand-area p {
+    color: #DCEAF7;
+    font-size: 0.95rem;
+}
+
+.live-status-card {
+    background: rgba(0, 34, 68, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 14px 20px;
+    border-radius: 8px;
+    backdrop-filter: blur(6px);
+}
+
+.pulse-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #6EE7B7;
+    margin-bottom: 4px;
+}
+
+.pulse-indicator .dot {
+    width: 8px;
+    height: 8px;
+    background-color: #34D399;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #34D399;
+}
+
+.timestamp small {
+    display: block;
+    font-size: 0.75rem;
+    color: #B8D4EE;
+}
+
+.timestamp strong {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+}
+
+/* Estrutura de Tópicos Organizados */
+.topic-block {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 32px;
+    box-shadow: 0 2px 10px rgba(17, 24, 39, 0.04);
+}
+
+.topic-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid var(--weg-blue-soft);
+}
+
+.topic-number {
+    background: var(--weg-blue-primary);
+    color: #FFFFFF;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 1.1rem;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.topic-header h2 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--weg-blue-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.topic-header p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* KPI Grid (Tópico 01) */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+}
+
+.kpi-card {
+    background: var(--weg-blue-soft);
+    border: 1px solid #C6DFF5;
+    border-left: 5px solid var(--weg-blue-primary);
+    border-radius: 8px;
+    padding: 18px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 87, 157, 0.12);
+}
+
+.kpi-card.kpi-alert {
+    background: var(--critico-bg);
+    border-color: var(--critico-border);
+    border-left-color: var(--critico-main);
+}
+
+.kpi-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.kpi-index {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    color: var(--weg-blue-primary);
+    font-size: 0.85rem;
+}
+
+.kpi-alert .kpi-index {
+    color: var(--critico-main);
+}
+
+.kpi-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.kpi-number {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--weg-blue-dark);
+    margin-bottom: 6px;
+}
+
+.kpi-number small {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.kpi-alert .kpi-number {
+    color: var(--critico-main);
+}
+
+.kpi-footer {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+/* Aspects Grid (Tópico 02) */
+.aspects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 16px;
+}
+
+.aspect-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: #F9FBFD;
+    border: 1px solid var(--border-light);
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.aspect-icon {
+    background: var(--weg-blue-primary);
+    color: #FFFFFF;
+    font-size: 1.25rem;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.aspect-info h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--weg-blue-dark);
+    margin-bottom: 4px;
+}
+
+.aspect-info p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.aspect-info strong {
+    color: var(--weg-blue-primary);
+    font-family: 'JetBrains Mono', monospace;
+}
+
+/* Tabela de Monitoramento (Tópico 03) */
+.table-container {
+    overflow-x: auto;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background-color: var(--weg-blue-primary);
+    color: #FFFFFF;
+}
+
+th {
+    padding: 14px 16px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid var(--border-light);
+    font-size: 0.9rem;
+    vertical-align: middle;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #F4F8FC;
+}
+
+.row-critico {
+    background-color: #FFF8F7;
+}
+
+.row-atencao {
+    background-color: #FFFDF5;
+}
+
+.motor-id {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--weg-blue-dark);
+    font-size: 0.95rem;
+}
+
+.motor-sector {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.mono {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+}
+
+.val-critico {
+    color: var(--critico-main);
+    font-weight: 700;
+}
+
+.val-atencao {
+    color: var(--atencao-main);
+    font-weight: 700;
+}
+
+.no-alert {
+    color: var(--normal-main);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.badge-normal {
+    background: var(--normal-bg);
+    color: var(--normal-main);
+    border: 1px solid var(--normal-border);
+}
+
+.badge-atencao {
+    background: var(--atencao-bg);
+    color: var(--atencao-main);
+    border: 1px solid var(--atencao-border);
+}
+
+.badge-critico {
+    background: var(--critico-bg);
+    color: var(--critico-main);
+    border: 1px solid var(--critico-border);
+}
+
+.alert-list {
+    list-style-position: inside;
+    font-size: 0.85rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+/* Plano de Manutenção (Tópico 04) */
+.maintenance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.maint-card {
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid var(--border-light);
+    border-top-width: 6px;
+}
+
+.card-critico {
+    background: var(--critico-bg);
+    border-color: var(--critico-border);
+    border-top-color: var(--critico-main);
+}
+
+.card-atencao {
+    background: var(--atencao-bg);
+    border-color: var(--atencao-border);
+    border-top-color: var(--atencao-main);
+}
+
+.card-normal {
+    background: var(--normal-bg);
+    border-color: var(--normal-border);
+    border-top-color: var(--normal-main);
+}
+
+.maint-badge {
+    font-weight: 800;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+}
+
+.maint-desc {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.maint-output {
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.maint-output code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+/* Footer */
+.weg-footer {
+    background-color: var(--weg-blue-dark);
+    color: #DCEAF7;
+    padding: 20px 0;
+    margin-top: 48px;
+    font-size: 0.85rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+@media (max-width: 640px) {
+    .topic-block {
+        padding: 20px;
+    }
+    .brand-area h1 {
+        font-size: 1.35rem;
+    }
+}
